@@ -288,6 +288,7 @@ h3 {
 }
 
 .hero-actions a,
+.hero-actions span,
 .contact-actions a,
 .contact-actions span {
   color: var(--accent);

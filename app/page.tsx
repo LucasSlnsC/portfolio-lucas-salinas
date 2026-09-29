@@ -67,7 +67,7 @@ export default function Home() {
             <a href="#proyectos">Proyectos</a>
             <a href="/cv-lucas-salinas-cancino.pdf">CV</a>
             <a href="https://github.com/LucasSlnsC">GitHub</a>
-            <a href="https://www.linkedin.com/in/lucas-salinas-cancino">LinkedIn</a>
+            <a href="https://www.linkedin.com/in/lucassalinascancino">LinkedIn</a>
           </div>
         </div>
 
@@ -137,7 +137,7 @@ export default function Home() {
           <span>lucassalinas.cancino@gmail.com</span>
           <a href="tel:+56949820738">+56 9 4982 0738</a>
           <a href="https://github.com/LucasSlnsC">GitHub <span aria-hidden="true">-&gt;</span></a>
-          <a href="https://www.linkedin.com/in/lucas-salinas-cancino">LinkedIn <span aria-hidden="true">-&gt;</span></a>
+          <a href="https://www.linkedin.com/in/lucassalinascancino">LinkedIn <span aria-hidden="true">-&gt;</span></a>
         </div>
       </section>
     </main>
